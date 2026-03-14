@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "hackathonId": 1,
+    "projectName": "NeuralDraft",
+    "description": "An AI-powered writing assistant that adapts to your style in real time, offering contextual suggestions and auto-completing long-form content with zero prompt engineering required.",
+    "teamName": "The Promptless Gang"
+  },
+  {
+    "id": 2,
+    "hackathonId": 1,
+    "projectName": "OpenMind Map",
+    "description": "A collaborative knowledge graph tool that automatically links related ideas across documents, slack messages, and notion pages — built on open graph standards.",
+    "teamName": "Graph Gurus"
+  },
+  {
+    "id": 3,
+    "hackathonId": 1,
+    "projectName": "AutoReview",
+    "description": "Automated code review bot that understands intent, not just syntax. Integrates with GitHub PRs and leaves human-readable comments grounded in your team's codebase history.",
+    "teamName": "Ship It Squad"
+  }
+]
